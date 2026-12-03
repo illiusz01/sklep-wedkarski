@@ -1,0 +1,13 @@
+# System / edytory
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Pliki tymczasowe Office
+~$*
+
+# Lokalne kopie i backupy bazy
+*.bak
+*.tmp
