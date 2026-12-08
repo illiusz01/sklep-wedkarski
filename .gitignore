@@ -11,3 +11,7 @@ desktop.ini
 # Lokalne kopie i backupy bazy
 *.bak
 *.tmp
+
+# Python
+.venv/
+__pycache__/
